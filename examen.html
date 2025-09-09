@@ -1,0 +1,107 @@
+<html>
+    <title></title>
+    <head>
+        <a href="#sec1">Nombres y apellidos</a>
+      <a href="#sec2">Horarios</a>
+      <a href="#sec3">Formularios</a>
+      <a href="#sec4">Datos Extra</a>
+      <HR>
+    </head>
+    <body>
+         <HR>
+      <h3><a name="sec1">S1-Nombres y apellidos</a></h3>
+      <FONT COLOR="#XXXYZZ"><h1 align="center"><tt>PRIMER PARCIAL TECNOLOGIAS EMERGENTES 02/2025</tt></h1></FONT>
+       <FONT COLOR="#XXXYZZ"><h2>NOMBRES: <ins>"inserte sus nombre completos"</ins></h2></FONT>
+       <FONT COLOR="#XXXYZZ"><h2>APELLIDOS: <del>"inserte sus apellidos completos"</del></h2></FONT>
+        <h3><a name="sec2">Horarios</a></h3>
+        <table border="10" align="center"> 
+    <tr align="center"> 
+      <td>Horas</td> 
+      <td bgcolor="9900CC">Lunes</td> 
+      <td>Martes</td> 
+      <td bgcolor="9900CC">Miercoles</td> 
+      <td>Jueves</td> 
+      <td bgcolor="9900CC">Viernes</td> 
+      <td>Sabado</td>
+      <td>Domingo</td> 
+    </tr> 
+    <tr> 
+      <td rowspan="2" bgcolor="red">07:00-09:00</td> 
+      <td>Matematicas</td> 
+      <td>Quimica</td> 
+      <td>Sociales</td> 
+      <td>Quimica</td> 
+      <td>Artes Plasticas</td> 
+      <td colspan="2" rowspan="6" align="center">Libre</td>   
+    </tr> 
+    <tr bgcolor="skyblue">  
+      <td>Matematicas</td> 
+      <td>Quimica</td> 
+      <td>Sociales</td> 
+      <td>Quimica</td> 
+      <td>Artes Plasticas</td> 
+    </tr> 
+    <tr> 
+      <td rowspan="2" bgcolor="yellow">10:00-12:00</td> 
+      <td>Sociales</td> 
+      <td>Artes Plasticas</td> 
+      <td>Artes Plasticas</td> 
+      <td>Quimica</td> 
+      <td>Artes Plasticas</td> 
+    </tr> 
+    <tr bgcolor="skyblue"> 
+      
+      <td>Sociales</td> 
+      <td>Artes Plasticas</td> 
+      <td>Artes Plasticas</td> 
+      <td>Quimica</td> 
+      <td>Artes Plasticas</td> 
+    </tr> 
+    <tr> 
+      <td rowspan="2" bgcolor="green">10:00-11:00</td> 
+      <td>Algebra</td> 
+      <td>Matematicas</td> 
+      <td>Fisica</td> 
+      <td>Quimica</td> 
+      <td>Sociales</td> 
+    </tr> 
+    <tr bgcolor="skyblue"> 
+      <td>Algebra</td> 
+      <td>Matematicas</td> 
+      <td>Fisica</td> 
+      <td>Quimica</td> 
+      <td>Sociales</td> 
+    </tr>
+</table> 
+<h3><a name="sec3">Formularios</a></h3>
+<form action="procesar.php" method="post" align="center">
+    <fieldset>
+    <legend>Datos personales</legend>
+    <label>Nombre: <input type="text" name="nombre"></label>
+    <label>apellidos: <input type="text" name="apellido"></label>
+    <label>Ciudad:</label>
+    <input list="ciudades" id="ciudad" name="ciudad" placeholder="Escribe o selecciona">
+        
+    <datalist id="ciudades">
+            <option value="La Paz"></option>
+            <option value="Cochabamba"></option>
+            <option value="Chuquisaca"></option>
+            <option value="Santa Cruz"></option>
+            <option value="Potosí"></option>
+            <option value="Tarija"></option>
+            <option value="Oruro"></option>
+            <option value="Pando"></option>
+            <option value="Beni"></option>
+        </datalist>
+    <label>fecha</label>
+    <input type="date"></input>
+    <label>hora</label>
+    <input type="time"></input>
+    </form>
+    </fieldset>
+    </body>
+    <h3><a name="sec4">otros datos</a></h3>
+    <footer align="center">Ingenieria de Sistema sede Tupiza <br>
+      TODOS LOS DERECHOS RESERVADOS @2025
+    </footer>
+</html>
